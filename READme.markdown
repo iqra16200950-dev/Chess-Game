@@ -1,6 +1,6 @@
 *Chess Game*
 heya internet traveller,welcome to the readme !
-I coded a browser-based chess game built using HTML , CSS and javascript.This proect recreates a playable two playe chessboard where players can select pieces ,see the availablemoves ,capture opposing team and as in irl chess take turns as white and black .
+I coded a browser-based chess game built using HTML , CSS and javascript.This proect recreates a playable two playe chessboard where players can select pieces ,see the availablemoves ,capture opposing team and as in irl chess take turns as white and black . Heres the playable link : https://iqra16200950-dev.github.io/Chess-Game/
 
 *What is this project for*
 Its a chess game that runs directly in the browser without requiring anything more.I share a lot of passion in chess and this was mainly made to help me practise and have familiarity with the movements and more  which will help me become a lil better than i am now lol. The chessbard was created using HTML elements with each suqare given and id based on its row and position and the pieces are represented by text identifiers. I alssoooo learnt how the javascript replaces the text identifiers with the corressponding pieces which lowkey felt like magic to me .
